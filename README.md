@@ -1,35 +1,31 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+# Vaibhav Pandey
 
-###
+I'm a B.Tech Information Technology student at SGSITS Indore, graduating in May 2028. I work mostly on backend and full-stack web development with Python, FastAPI and PostgreSQL.
 
-<p align="left">Hi there! I'm a B.Tech Computer Science student passionate about Full-Stack Development, AI/ML, and Cybersecurity. I'm currently building real-world projects that combine smart design with powerful functionality — with a strong focus on solving meaningful problems.</p>
+**I'm looking for a Summer 2027 internship.**
 
-###
+## Experience
 
-<h2 align="left">About me</h2>
+**Web Developer Intern, Vigility Technologies** (2025): built backend APIs with FastAPI and PostgreSQL, and worked on Digiice, the company's BI and AI platform.
 
-###
+## Projects
 
-<p align="left">Hi there! I'm a B.Tech Computer Science student passionate about Full-Stack Development, AI/ML, and Cybersecurity. I'm currently building real-world projects that combine smart design with powerful functionality — with a strong focus on solving meaningful problems.<br><br>🌱 Currently learning: Python for AI/ML, Frontend Development, and Cybersecurity<br><br>🚀 Working on: A full-stack Smart Student Assistant project integrating AI and APIs<br><br>🧠 Goals: Build impactful products, land a paid internship in tech, and grow as a developer<br><br>🎯 Interests: Tech that improves lives, automation, and efficient user experience design<br><br>💻 Languages: Python, C, (learning C++/Java for DSA), HTML/CSS, JavaScript<br><br>🌐 Tools & Tech: Flask, Git/GitHub, VS Code, Figma, REST APIs, SQL, Tailwind CSS<br><br>Let’s connect and collaborate!<br>📫 Reach me at: your- vaibhavpandeyvp01@gmail.com</p>
+- **AI-Based Smart Attendance System:** a mobile app and web dashboard that use face recognition and device validation to prevent proxy attendance. Built with React Native, Node.js, Firebase and Python/Flask.
+- **Vigility Technologies Website Clone:** a responsive Flask site that saves contact form entries to SQLite.
+- **[Sign-in](https://github.com/vipkiller067/sign-in):** a learning project on password hashing and sessions with Express and MongoDB.
+- **[Daily Task Tracker](https://github.com/vipkiller067/daily-task-tracker):** a small Python command-line app with tests.
+- **[Portfolio](https://github.com/vipkiller067/portfolio):** my personal site in HTML, CSS and JavaScript.
 
-###
+I also practise data structures and algorithms in Java: [NeetCode solutions](https://github.com/vipkiller067/neetcode-submissions-9x3ji15x).
 
-<h2 align="left">I code with</h2>
+## Skills
 
-###
+- **Languages:** C, C++, Java, Python, JavaScript, SQL
+- **Web:** HTML, CSS, React.js, Tailwind CSS, FastAPI, Flask, Node.js (Basic)
+- **AI / ML:** NumPy, Pandas, Matplotlib, Scikit-learn, Jupyter Notebook, TensorFlow (Basic)
+- **Databases and cloud:** PostgreSQL, MySQL, Firebase, MongoDB (Basic), Render, Vercel
+- **Tools:** Git, GitHub, VS Code, Postman, Figma, Google Colab
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-</div>
+## Contact
 
-###
+[Email](mailto:vaibhavpandeyvp01@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vaibhav-pandey-b2524134a)

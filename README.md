@@ -14,7 +14,7 @@ I'm a B.Tech Information Technology student at SGSITS Indore, graduating in May 
 - **Vigility Technologies Website Clone:** a responsive Flask site that saves contact form entries to SQLite.
 - **[Sign-in](https://github.com/vipkiller067/sign-in):** a learning project on password hashing and sessions with Express and MongoDB.
 - **[Daily Task Tracker](https://github.com/vipkiller067/daily-task-tracker):** a small Python command-line app with tests.
-- **[Portfolio](https://github.com/vipkiller067/portfolio):** my personal site in HTML, CSS and JavaScript.
+- **[Portfolio](https://github.com/vipkiller067/portfolio):** my personal site in HTML, CSS and JavaScript ([live](https://premium-developer--portfolio.vercel.app)).
 
 I also practise data structures and algorithms in Java: [NeetCode solutions](https://github.com/vipkiller067/neetcode-submissions-9x3ji15x).
 
@@ -28,4 +28,4 @@ I also practise data structures and algorithms in Java: [NeetCode solutions](htt
 
 ## Contact
 
-[Email](mailto:vaibhavpandeyvp01@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vaibhav-pandey-b2524134a)
+[Portfolio](https://premium-developer--portfolio.vercel.app) · [Email](mailto:vaibhavpandeyvp01@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vaibhav-pandey-b2524134a)
